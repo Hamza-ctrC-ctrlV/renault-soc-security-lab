@@ -2,7 +2,17 @@
 
 **Design, deployment and validation of an integrated Security Operations Center**
 
-`Network Security` · `SIEM / XDR` · `Threat Intelligence` · `DFIR` · `SOAR`
+<p>
+  <img src="https://img.shields.io/badge/pfSense-212121?style=for-the-badge&logo=pfsense&logoColor=white" alt="pfSense" />
+  <img src="https://img.shields.io/badge/Suricata-EC5E2B?style=for-the-badge&logo=suricata&logoColor=white" alt="Suricata" />
+  <img src="https://img.shields.io/badge/Wazuh-005571?style=for-the-badge&logo=wazuh&logoColor=white" alt="Wazuh" />
+  <img src="https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows Server 2022" />
+  <img src="https://img.shields.io/badge/MISP-000000?style=for-the-badge&logo=shield&logoColor=white" alt="MISP" />
+  <img src="https://img.shields.io/badge/TheHive-F5A623?style=for-the-badge&logo=thehive&logoColor=white" alt="TheHive" />
+  <img src="https://img.shields.io/badge/Cortex-4A90E2?style=for-the-badge&logo=elastic&logoColor=white" alt="Cortex" />
+  <img src="https://img.shields.io/badge/Velociraptor-1F2937?style=for-the-badge&logo=linux&logoColor=white" alt="Velociraptor" />
+  <img src="https://img.shields.io/badge/Shuffle_SOAR-FF6B00?style=for-the-badge&logo=n8n&logoColor=white" alt="Shuffle SOAR" />
+</p>
 
 | Internship information | Details |
 |---|---|
